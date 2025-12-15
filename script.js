@@ -14,11 +14,11 @@ let posisi = [];
 let giliran = 0;
 
 // Mapping ular & tangga
-const tangga = {4:14, 9:31, 20:38, 28:84, 40:59, 51:67, 63:81, 71:91};
-const ular = {17:7, 54:34, 62:19, 64:60, 87:24, 93:73, 95:75, 99:78};
+const tangga = {4:14, 9:31, 25:44, 47:74, 58:99};
+const ular = {22:3, 41:20, 90:70, 95:64};
 
 // Nomor yang memiliki kartu challenge
-const challengeTiles = [7, 17, 23, 69, 80, 97, 31, 60, 45, 65];
+const challengeTiles = [7, 17, 23, 31, 45, 60, 71, 65, 69, 97];
 
 const challengeList = [
   "Sebutkan nama-nama Nabi",
@@ -61,11 +61,12 @@ function buatCell(n){
 
   // Tambah icon kartu challenge
   if (challengeTiles.includes(n)) {
-    const icon = document.createElement("span");
-    icon.textContent = "🎴";
-    icon.style.fontSize = "14px";
+     const icon = document.createElement("img");
+    icon.src = "kartu.png";
+    icon.alt = "Kartu Challenge";
     icon.style.position = "absolute";
-    icon.style.marginTop = "-12px";
+    icon.style.width = "36px";
+    icon.style.height = "30px";
     c.appendChild(icon);
   }
 
